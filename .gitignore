@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw / large data — keep only the clean CSV
+data/raw/
+Data/raw/
+data/Raw/
+Data/Raw/
+*.csv.zip
+*.zip
+
+# Secrets
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
