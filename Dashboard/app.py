@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -12,8 +13,6 @@ ZOMATO_RED = "#CB202D"
 PLOTLY_TEMPLATE = "plotly_white"
 
 @st.cache_data
-from pathlib import Path
-
 def load_data():
     here = Path(__file__).parent
     csv_path = here.parent / "Data" / "clean" / "zomato_clean.csv"
