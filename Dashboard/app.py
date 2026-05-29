@@ -12,8 +12,12 @@ ZOMATO_RED = "#CB202D"
 PLOTLY_TEMPLATE = "plotly_white"
 
 @st.cache_data
+from pathlib import Path
+
 def load_data():
-    df = pd.read_csv("../data/clean/zomato_clean.csv")
+    here = Path(__file__).parent
+    csv_path = here.parent / "Data" / "clean" / "zomato_clean.csv"
+    df = pd.read_csv(csv_path)
     for c in ["online_order", "book_table"]:
         if c in df.columns:
             df[c] = df[c].astype(bool)
