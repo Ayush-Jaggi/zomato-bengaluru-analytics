@@ -2,7 +2,7 @@
 
 End-to-end analytics on **9,284 unique restaurants** across 90+ Bengaluru neighborhoods. Python data cleaning → MySQL warehouse → SQL analysis → interactive Streamlit dashboard.
 
-**🔥 [Live Dashboard](https://share.streamlit.io)** *(link will go here after deploy)*
+**🔥 [Live Dashboard](https://zomato-bengaluru-analytics-9qjz8uvrpboyezwyxbnxty.streamlit.app/)
 
 ## Stack
 - **Python** · pandas, NumPy, SQLAlchemy
